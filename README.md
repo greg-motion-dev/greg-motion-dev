@@ -7,7 +7,7 @@ I've designed, animated and built for the web for a decade: brand and UI systems
 ### 🚀 Featured work
 
 - **[orry-consulting](https://github.com/greg-motion-dev/orry-consulting)** — headless Next.js / TypeScript platform for a finance creator with 30k+ followers (in progress)
-- **[apple-3d-showcase-website](https://github.com/greg-motion-dev/apple-3d-showcase-website)** — Apple-style product page with an interactive 3D MacBook (R3F + GSAP)
+- **[3d-showcase-website](https://github.com/greg-motion-dev/apple-3d-showcase-website)** — Apple-style product page with an interactive 3D MacBook (R3F + GSAP)
 - **[interest-ing](https://github.com/greg-motion-dev/interest-ing)** — compound interest you can play with: sliders, live charts, saved scenarios
 - **[cocktail-website](https://github.com/greg-motion-dev/cocktail-website)** — a cocktail menu told as a story, with GSAP-driven motion
 
