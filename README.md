@@ -20,6 +20,6 @@ I've designed, animated and built for the web for a decade: brand and UI systems
 
 ### 🧭 What's next
 
-Augmented reality (WebAR / WebXR) and digital products for the energy transition, building on my climate-sector work with the European Climate Foundation.
+Augmented reality (WebAR / WebXR) and digital products for the energy, tech and research sector.
 
 📍 Berlin, Germany · Open to full-time roles · [LinkedIn](https://www.linkedin.com/in/gregtel/)
